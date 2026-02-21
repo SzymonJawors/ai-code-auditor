@@ -29,7 +29,7 @@ A powerful Python automation tool that leverages **Google Gemini 2.5 Flash** to 
 
 # AI-Driven Infrastructure & Code Auditor 
 
-Potężne narzędzie automatyzujące w Pythonie, wykorzystujące **Google Gemini 2.0/1.5** do przeprowadzania głębokich audytów bezpieczeństwa i jakości kodu w projektach wielojęzycznych.
+Potężne narzędzie automatyzujące w Pythonie, wykorzystujące **Google Gemini 2.5** do przeprowadzania audytów bezpieczeństwa i jakości kodu w projektach wielojęzycznych.
 
 ##  Kluczowe Funkcje
 - **Obsługa wielu technologii:** Automatycznie wykrywa i analizuje pliki `.py`, `.js`, `.ts`, `.cpp`, `.go`, `.java` i wiele innych.
