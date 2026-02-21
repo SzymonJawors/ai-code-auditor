@@ -17,13 +17,13 @@ A powerful Python automation tool that leverages **Google Gemini 2.5 Flash** to 
 ##  Quick Start
 
 1. **Install Dependencies:**
- ```bash pip install -U google-genai```
+ ```pip install -U google-genai```
 
 2. **Set your API Key:**
  - Create .env file and put GOOGLE_API_KEY=api_key
 
 3. **Run the program**
- ```bash python aiAuditor.py```
+ ```python aiAuditor.py```
 
 ### PL
 
