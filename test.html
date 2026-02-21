@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>test</title>
+  </head>
+  <body>
+    <div>
+        <button onclick="sampleDownload()">Download Sample Data</button>
+        <div id="output"></div>
+    </div>
+    <script>
+      async function sampleDownload() {
+        try {
+          const res = await fetch(
+            "https://jsonplaceholder.typicode.com/todos/1",
+          );
+          const data = await res.json();
+          document.getElementById("output").innerHTML = data.title;
+        } catch (error) {
+          console.log("Error fetching data:", error);
+        }
+      }
+    </script>
+  </body>
+</html>
